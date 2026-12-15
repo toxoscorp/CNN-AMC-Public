@@ -1,0 +1,10 @@
+Commands to reproduce the training results
+
+python train_cnn.py --device cuda --epochs 45 --snr-min -10 --snr-max 30 --seed 42 --samples-per-cell 512 --train-samples-per-cell 614 --output results/pre_standard_45
+
+python train_cnn.py --device cuda --curriculum --epochs 15 --snr-min -10 --snr-max 30 --seed 42 --samples-per-cell 512 --train-samples-per-cell 614  --output results/pre_curriculum_45
+
+python train_cnn.py --device cuda --epochs 45 --snr-min 6 --snr-max 30 --seed 42 --samples-per-cell 512 --train-samples-per-cell 614 --output results/pre_standard_45_SNR6_30
+
+python train_cnn.py --device cuda --epochs 45 --snr-min -20 --snr-max 30 --seed 42 --samples-per-cell 512 --train-samples-per-cell 614 --output results/pre_standard_45_SNR-20_30
+
